@@ -13,6 +13,27 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+~~~
+# Program to check whether a number is even or odd
+
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+~~~
+
 ## Output
+~~~
+Enter a number: 8
+EVEN
+
+Enter a number: 7
+ODD
+~~~
 
 ## Result
+The program successfully checks whether the given number is even or odd using if...else statements.
+
+Negative numbers work too, since in Python -3 % 2 gives 1, so -3 is correctly reported as ODD.
